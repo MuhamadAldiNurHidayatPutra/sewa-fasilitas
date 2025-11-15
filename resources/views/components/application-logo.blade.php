@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo_ctp2.png') }}" alt="Logo" class="w-16 h-20 mx-auto">
